@@ -1,7 +1,7 @@
 import styled from 'styled-components';
 
 const StyledText = styled.h1`
-    color: orange;
+    color: Red;
 `;
 
 
