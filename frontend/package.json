@@ -1,0 +1,36 @@
+{
+  "name": "cicd-for-real-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "jest --env=jsdom",
+    "test:watch": "npm run test -- --watch",
+    "clean": "node -e \"const fs=require('fs'); ['node_modules','.next','package-lock.json'].forEach(p=>fs.rmSync(p,{recursive:true,force:true}))\"",
+    "reinstall": "npm run clean && npm install"
+  },
+  "dependencies": {
+    "next": "14.2.30",
+    "prop-types": "15.8.1",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-is": "18.2.0",
+    "styled-components": "5.3.11"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "6.4.8",
+    "@testing-library/react": "15.0.7",
+    "@testing-library/react-hooks": "8.0.1",
+    "babel-plugin-styled-components": "2.1.4",
+    "jest": "29.7.0",
+    "jest-canvas-mock": "2.5.2",
+    "jest-environment-jsdom": "29.7.0",
+    "jest-styled-components": "7.2.0"
+  },
+  "engines": {
+    "node": ">=18.17.0 <23",
+    "npm": ">=9"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "cicd-for-real-main",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "start:frontend": "npm --prefix frontend run start",
+    "test:frontend": "npm --prefix frontend run test",
+    "clean:frontend": "npm --prefix frontend run clean",
+    "reinstall:frontend": "npm --prefix frontend run reinstall"
+  },
+  "engines": {
+    "node": ">=18.17.0 <23",
+    "npm": ">=9"
+  }
+}
